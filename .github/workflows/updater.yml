@@ -28,6 +28,7 @@ jobs:
 
       - name: Install dependencies
         run: |
+          sudo apt-get update
           python -m pip install --upgrade pip
           pip install pytz
           sudo apt-get install -y xmltv
